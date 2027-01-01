@@ -1,0 +1,10 @@
+outfit_modify
+
+Derived from the AppearanceTools plugin (v1.5.1) of Cabbird:
+https://github.com/CabbirdAP/Cabbird
+
+Original authors: Cabbird / CarolBicsi / DayDreamerDD
+License: AGPL-3.0-only (see LICENSE)
+
+Changes: plugin ID and display name changed to outfit.modify / outfit_modify,
+packaged as a standalone third-party plugin. Plugin functionality is unchanged.
