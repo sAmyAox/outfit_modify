@@ -9,10 +9,10 @@
     "Games": ["ap"],
     "ApiMajor": 1,
     "Tags": ["appearance", "wardrobe", "skins"],
-    "RepoUrl": "https://github.com/OWNER/REPOSITORY",
+    "RepoUrl": "https://github.com/sAmyAox/outfit_modify",
     "IconUrl": "",
-    "DownloadLinkInstall": "https://github.com/OWNER/REPOSITORY/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/OWNER/REPOSITORY/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
     "AcceptsFeedback": true
   }
 ]

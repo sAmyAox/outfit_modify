@@ -22,7 +22,7 @@ Expand-Archive .temp/dependencies/Cabbird-1.8.0-tools.zip .temp/dependencies/too
 # 配置、构建、打包（打包脚本会自动生成 dist/pluginmaster.json）
 cmake --preset windows-vs2022 "-DCabbirdSDK_DIR=$PWD/.temp/dependencies/sdk/lib/cmake/CabbirdSDK"
 cmake --build --preset windows-relwithdebinfo --target outfit_modify
-./tools/package.ps1 -Repository OWNER/REPOSITORY
+./tools/package.ps1 -Repository sAmyAox/outfit_modify
 ```
 
 本地也可用任意 `CabbirdSDK_DIR` 指向已安装的 Cabbird SDK。首次配置会通过 FetchContent 拉取 nlohmann/json 3.11.3；离线环境可加 `-DFETCHCONTENT_SOURCE_DIR_NLOHMANN_JSON=<已下载的 json 源码目录>`。
@@ -44,12 +44,12 @@ cmake --build --preset windows-relwithdebinfo --target outfit_modify
    - 发布 GitHub Release，包含 `outfit.modify-<版本>.zip` 和 `pluginmaster.json`
 4. 回到 Cabbird 启动器的 **插件 → 第三方插件**，添加库链（HTTPS 直链，返回 JSON 数组）：
    ```
-   https://github.com/OWNER/REPOSITORY/releases/latest/download/pluginmaster.json
+   https://github.com/sAmyAox/outfit_modify/releases/latest/download/pluginmaster.json
    ```
    启用并刷新目录后即可安装/更新 `outfit_modify`。
 
 注意：
 - 库链不能填 GitHub 仓库首页；标签名必须是 `v<manifest.version>`。
-- `tools/package.ps1` 会根据 GitHub 仓库自动写入下载地址，源码里的 `OWNER/REPOSITORY` 占位符只用于本地模板。
+- `tools/package.ps1` 会根据 GitHub 仓库自动写入下载地址。
 - 换用其他版本 SDK 时同时调整 `.github/workflows/plugin.yml` 的 `CABBIRD_SDK_TAG` 和 README 的构建命令。
 - 本插件在官方宿主上不受 `cabbird.appearance-tools` 的拒绝策略影响，因为插件 ID 已更换；请保持 ID 与 DLL 描述符一致（已由 manifest 生成）。
