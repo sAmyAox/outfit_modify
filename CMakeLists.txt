@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.22)
 project(outfit_modify LANGUAGES CXX)
 
-set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+# The host requires plugins to use the dynamic CRT (/MD) for manual mapping.
 
 include(FetchContent)
 set(JSON_BuildTests OFF CACHE BOOL "" FORCE)

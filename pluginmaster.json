@@ -2,7 +2,7 @@
   {
     "Name": "outfit_modify",
     "InternalName": "outfit.modify",
-    "Version": "1.1.0",
+    "Version": "1.1.1",
     "Author": "Cabbird / CarolBicsi / DayDreamerDD",
     "Punchline": "Local wardrobe, hero and kibo skins, dorm backgrounds and trial heroes",
     "Description": "Local wardrobe, hero and kibo skins, dorm backgrounds and trial heroes",
@@ -11,8 +11,8 @@
     "Tags": ["appearance", "wardrobe", "skins"],
     "RepoUrl": "https://github.com/sAmyAox/outfit_modify",
     "IconUrl": "",
-    "DownloadLinkInstall": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.0/outfit.modify-1.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.1/outfit.modify-1.1.1.zip",
+    "DownloadLinkUpdate": "https://github.com/sAmyAox/outfit_modify/releases/download/v1.1.1/outfit.modify-1.1.1.zip",
     "AcceptsFeedback": true
   }
 ]

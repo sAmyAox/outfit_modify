@@ -32,10 +32,10 @@ cmake --build --preset windows-relwithdebinfo --target outfit_modify
 ## 发布到 GitHub 并生成库链
 
 1. 在 GitHub 新建仓库（公开或私有均可，库链需可被本机访问），把本目录全部内容推到 `main`。
-2. 确认 `plugins/outfit_modify/manifest.json` 的 `version`（当前 `1.1.0`），推送同名标签：
+2. 确认 `plugins/outfit_modify/manifest.json` 的 `version`（当前 `1.1.1`），推送同名标签：
    ```powershell
-   git tag v1.1.0
-   git push origin v1.1.0
+   git tag v1.1.1
+   git push origin v1.1.1
    ```
 3. 仓库内的 GitHub Actions（`.github/workflows/plugin.yml`）会在标签推送后自动：
    - 下载 Cabbird SDK/Tools 并校验本地化
@@ -51,5 +51,6 @@ cmake --build --preset windows-relwithdebinfo --target outfit_modify
 注意：
 - 库链不能填 GitHub 仓库首页；标签名必须是 `v<manifest.version>`。
 - `tools/package.ps1` 会根据 GitHub 仓库自动写入下载地址。
+- 宿主的手动映射要求插件使用动态 CRT（/MD），本工程不要设置 `CMAKE_MSVC_RUNTIME_LIBRARY` 为静态 CRT。
 - 换用其他版本 SDK 时同时调整 `.github/workflows/plugin.yml` 的 `CABBIRD_SDK_TAG` 和 README 的构建命令。
 - 本插件在官方宿主上不受 `cabbird.appearance-tools` 的拒绝策略影响，因为插件 ID 已更换；请保持 ID 与 DLL 描述符一致（已由 manifest 生成）。
